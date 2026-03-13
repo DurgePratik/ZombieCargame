@@ -1,0 +1,12 @@
+# ninja log v5
+732	3215	7951238712459632	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	6be8104f80df1874
+3221	4345	7951238722802932	C:/Users/prati/KraftonAssignment - ifreq - Copy - Copy/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/2may2837/obj/arm64-v8a/libswappywrapper.so	b80229cee38c3e80
+227	8137	7951238761592068	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	b44c87e9c3ce818d
+126	8192	7951238761669097	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	ab38dfceb12d6891
+85	8243	7951238762972051	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	813ed6f71fbeaf0f
+704	8314	7951238763728349	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	fd4655e8821390c2
+4	8622	7951238766695615	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	66c9664aa338e46
+363	9342	7951238774170964	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	301272b61a290f5d
+313	9580	7951238776597520	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	59c1abb23eabb614
+51	9917	7951238779892554	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	dd046a7fc203ecb2
+9918	10110	7951238782027502	C:/Users/prati/KraftonAssignment - ifreq - Copy - Copy/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/2may2837/obj/arm64-v8a/libgame.so	f3e686306bb05d7b
